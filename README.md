@@ -8,12 +8,12 @@ This version combines a modern, maintainable structure with the extensive algori
 
 ## 🚀 Key Features
 
-  * **Massive Algorithm Library**: Identifies a wide range of algorithms, including MD5, SHA-1, SHA-2 family, Bcrypt, Scrypt, Argon2, NTLM, various checksums (CRC, Adler), framework-specific hashes (Django, WordPress), and many more.
-  * **High-Precision Identification**: Uses regular expressions for precise matching of hash formats, including those with unique prefixes (`$2y$`, `$apr1$`), internal structures (`hash:salt`), and specific character sets.
-  * **Confidence Levels**: Each match is assigned a confidence level (**High**, **Medium**, or **Low**) to distinguish between unique, unambiguous formats and those that are identified purely by length and could be one of many types.
-  * **Clean & Sorted Output**: Results are presented in a clean, color-coded table, sorted by confidence level to show the most likely matches first.
-  * **Easy to Use**: Run it interactively or pass a hash directly as a command-line argument.
-  * **Extensible**: Adding new hash definitions is as simple as adding a new entry to the `HASH_DEFINITIONS` list in the script.
+* **Massive Algorithm Library**: Identifies a wide range of algorithms, including MD5, SHA-1, SHA-2 family, Bcrypt, Scrypt, Argon2, NTLM, various checksums (CRC, Adler), framework-specific hashes (Django, WordPress), and many more.
+* **High-Precision Identification**: Uses regular expressions for precise matching of hash formats, including those with unique prefixes (`$2y$`, `$apr1$`), internal structures (`hash:salt`), and specific character sets.
+* **Confidence Levels**: Each match is assigned a confidence level (**High**, **Medium**, or **Low**) to distinguish between unique, unambiguous formats and those that are identified purely by length and could be one of many types.
+* **Clean & Sorted Output**: Results are presented in a clean, color-coded table, sorted by confidence level to show the most likely matches first.
+* **Easy to Use**: Run it interactively or pass a hash directly as a command-line argument.
+* **Extensible**: Adding new hash definitions is as simple as adding a new entry to the `HASH_DEFINITIONS` list in the script.
 
 -----
 
@@ -27,7 +27,7 @@ Hashify is a single-file script with one optional dependency for colored output.
 
     ```bash
     git clone https://github.com/subrat243/Hashify.git
-    cd hashify
+    cd Hashify
     ```
 
 3.  **Install Optional Dependency**: For a better user experience with colored output, install `colorama`.
@@ -42,7 +42,7 @@ Hashify is a single-file script with one optional dependency for colored output.
 
 You can run Hashify in two ways:
 
-### 1\. Interactive Mode
+### 1. Interactive Mode
 
 Simply run the script without any arguments to be prompted for input.
 
@@ -50,7 +50,7 @@ Simply run the script without any arguments to be prompted for input.
 python hashify.py
 ```
 
-### 2\. Command-Line Argument
+### 2. Command-Line Argument
 
 Pass the hash you want to identify directly as an argument.
 
