@@ -6,7 +6,7 @@ This version combines a modern, maintainable structure with the extensive algori
 
 -----
 
-## 🚀 Key Features
+## Key Features
 
 * **Massive Algorithm Library**: Identifies a wide range of algorithms, including MD5, SHA-1, SHA-2 family, Bcrypt, Scrypt, Argon2, NTLM, various checksums (CRC, Adler), framework-specific hashes (Django, WordPress), and many more.
 * **High-Precision Identification**: Uses regular expressions for precise matching of hash formats, including those with unique prefixes (`$2y$`, `$apr1$`), internal structures (`hash:salt`), and specific character sets.
@@ -17,7 +17,7 @@ This version combines a modern, maintainable structure with the extensive algori
 
 -----
 
-## 🛠️ Installation
+## Installation
 
 Hashify is a single-file script with one optional dependency for colored output.
 
@@ -38,7 +38,7 @@ Hashify is a single-file script with one optional dependency for colored output.
 
 -----
 
-## ⚙️ Usage
+## Usage
 
 You can run Hashify in two ways:
 
@@ -60,7 +60,7 @@ python hashify.py <hash_string>
 
 -----
 
-## ✨ Example Output
+## Example Output
 
 Here are a few examples of Hashify in action.
 
@@ -144,7 +144,7 @@ which can lead to multiple possibilities for a single input.
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
