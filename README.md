@@ -1,5 +1,10 @@
 # Hashify v2.0: The Comprehensive Hash Identifier
 
+![Python](https://img.shields.io/badge/Python-3.6%2B-blue?logo=python&logoColor=white)
+![Version](https://img.shields.io/badge/Version-2.0-orange)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Algorithms](https://img.shields.io/badge/Algorithms-50%2B-brightgreen)
+
 Hashify is a powerful, modern, and easy-to-use Python tool designed to identify the type of a given hash or checksum. It uses a comprehensive, regex-based library of over 50 hash algorithms to provide fast and accurate identification, complete with confidence levels to help you quickly pinpoint the most likely candidates.
 
 This version combines a modern, maintainable structure with the extensive algorithm list.
