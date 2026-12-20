@@ -129,14 +129,14 @@ def identify_hash_type(hash_string: str) -> List[Dict[str, Any]]:
 def print_results(matches: List[Dict[str, Any]]) -> None:
     """Prints the results in a formatted, sorted table with optional colors."""
     if not matches:
-        print("\n❌ No matches found. The hash may be invalid or from an unsupported algorithm.")
+        print("\n[!] No matches found. The hash may be invalid or from an unsupported algorithm.")
         return
 
     # Sort results: High -> Medium -> Low confidence, then alphabetically by name
     confidence_map = {'High': 0, 'Medium': 1, 'Low': 2}
     matches.sort(key=lambda x: (confidence_map[x['confidence']], x['name']))
 
-    print(f"\n✅ Found {len(matches)} potential match(es) for your input:")
+    print(f"\n[+] Found {len(matches)} potential match(es) for your input:")
 
     # Use a set to avoid printing duplicate 'Various ...' messages
     printed_generic_messages = set()
