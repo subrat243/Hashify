@@ -74,7 +74,7 @@ Here are a few examples of Hashify in action.
 ```bash
 $ python hashify.py '$2a$12$Y3s84vT7cT6F3t.a.j/J.uB7qZ9Y0wX0kZ3g7f9hR5qE6lI8wO4uO'
 
-✅ Found 1 potential match(es) for your input:
+[+] Found 1 potential match(es) for your input:
 ======================================================================
 Algorithm                           Confidence      Category
 ----------------------------------------------------------------------
@@ -92,7 +92,7 @@ A 32-character hexadecimal string could be one of many algorithms. Hashify lists
 ```bash
 $ python hashify.py 1f3870be274f6c49b3e31a0c6728957f
 
-✅ Found 10 potential match(es) for your input:
+[+] Found 10 potential match(es) for your input:
 ======================================================================
 Algorithm                           Confidence      Category
 ----------------------------------------------------------------------
@@ -117,7 +117,7 @@ which can lead to multiple possibilities for a single input.
 ```bash
 $ python hashify.py 1132c253
 
-✅ Found 3 potential match(es) for your input:
+[+] Found 3 potential match(es) for your input:
 ======================================================================
 Algorithm                           Confidence      Category
 ----------------------------------------------------------------------
@@ -129,6 +129,24 @@ GHash-32-3 / GHash-32-5             Low             Numeric Hash
 Note: Medium/Low confidence results are based on hash length and character set,
 which can lead to multiple possibilities for a single input.
 ```
+
+-----
+
+## Sample Test Hashes
+
+You can use these sample hashes to test Hashify:
+
+| Algorithm | Sample Hash | Confidence |
+|-----------|-------------|------------|
+| Bcrypt | `$2a$12$Y3s84vT7cT6F3t.a.j/J.uB7qZ9Y0wX0kZ3g7f9hR5qE6lI8wO4uO` | High |
+| Argon2id | `$argon2id$v=19$m=65536,t=3,p=4$c29tZXNhbHQ$RdescudvJCsgt3ub+b+dWRWJTmaaJObG` | High |
+| MD5 Crypt (Unix) | `$1$r4nd0m$5gK6yV2mQ9xL8pZ1wN3bC0` | High |
+| Django SHA-256 | `sha256$salt123$9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08` | High |
+| MD5 | `5d41402abc4b2a76b9719d911017c592` | Medium |
+| SHA-1 | `aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d` | Medium |
+| SHA-256 | `2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824` | Medium |
+| SHA-512 | `9b71d224bd62f3785d96d46ad3ea3d73319bfbc2890caadae2dff72519673ca72323c3d99ba5c11d7c7acc6e14b8c5da0c4663475c2e5c3adef46f73bcdec043` | Medium |
+| CRC-32 | `1132c253` | Low |
 
 -----
 
